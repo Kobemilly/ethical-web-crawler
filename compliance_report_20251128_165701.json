@@ -1,0 +1,163 @@
+{
+  "timestamp": "2025-11-28T16:57:01.319091",
+  "target_urls": [
+    "https://httpbin.org/html",
+    "https://httpbin.org/robots.txt",
+    "https://example.com"
+  ],
+  "overall_score": 58,
+  "compliance_level": "需要改善",
+  "summary": "發現 2 個高優先級問題，建議儘快修正",
+  "technical_compliance": {
+    "delay_settings": {
+      "min_delay": 1,
+      "max_delay": 2,
+      "average_delay": 1.5,
+      "status": "compliant"
+    },
+    "concurrency_settings": {
+      "max_concurrent": 5,
+      "status": "compliant"
+    },
+    "user_agent_settings": {
+      "user_agent": "DataCollector/1.0",
+      "has_contact_info": false,
+      "identifies_as_bot": false,
+      "status": "acceptable"
+    },
+    "timeout_settings": {
+      "timeout": 20,
+      "status": "compliant"
+    },
+    "score": 90,
+    "robots_compliance": {
+      "respect_robots": true,
+      "robots_files_checked": 2,
+      "forbidden_urls": [],
+      "allowed_urls": [
+        "https://httpbin.org/html",
+        "https://httpbin.org/robots.txt",
+        "https://example.com"
+      ],
+      "crawl_delays": {},
+      "score": 100
+    }
+  },
+  "legal_compliance": {
+    "terms_of_service_check": {
+      "https://httpbin.org": {
+        "found": false,
+        "status": "not_found"
+      },
+      "https://example.com": {
+        "found": false,
+        "status": "not_found"
+      }
+    },
+    "copyright_check": {
+      "https://httpbin.org": {
+        "found": false,
+        "status": "not_found"
+      },
+      "https://example.com": {
+        "found": false,
+        "status": "not_found"
+      }
+    },
+    "privacy_policy_check": {
+      "https://httpbin.org": {
+        "found": false,
+        "status": "not_found"
+      },
+      "https://example.com": {
+        "found": false,
+        "status": "not_found"
+      }
+    },
+    "score": 0
+  },
+  "ethical_compliance": {
+    "purpose_clarity": {
+      "has_clear_purpose": false,
+      "user_agent": "DataCollector/1.0"
+    },
+    "data_usage": {
+      "score": 15,
+      "note": "需要手動確認資料使用是否合理和合法"
+    },
+    "server_respect": {
+      "score": 35,
+      "delay_appropriate": true,
+      "concurrency_appropriate": true,
+      "respects_robots": true
+    },
+    "transparency": {
+      "score": 0,
+      "has_contact_info": false,
+      "identifies_as_bot": false
+    },
+    "score": 75
+  },
+  "issues": [
+    {
+      "category": "法律合規",
+      "severity": "high",
+      "title": "找不到使用條款 - https://httpbin.org",
+      "description": "無法找到網站的使用條款頁面",
+      "recommendation": "手動檢查網站使用條款，確保爬取行為符合網站規定",
+      "url": "https://httpbin.org"
+    },
+    {
+      "category": "法律合規",
+      "severity": "medium",
+      "title": "版權聲明檢查 - https://httpbin.org",
+      "description": "網站可能包含受版權保護的內容",
+      "recommendation": "確保爬取和使用的資料符合版權法要求",
+      "url": "https://httpbin.org"
+    },
+    {
+      "category": "法律合規",
+      "severity": "high",
+      "title": "找不到使用條款 - https://example.com",
+      "description": "無法找到網站的使用條款頁面",
+      "recommendation": "手動檢查網站使用條款，確保爬取行為符合網站規定",
+      "url": "https://example.com"
+    },
+    {
+      "category": "法律合規",
+      "severity": "medium",
+      "title": "版權聲明檢查 - https://example.com",
+      "description": "網站可能包含受版權保護的內容",
+      "recommendation": "確保爬取和使用的資料符合版權法要求",
+      "url": "https://example.com"
+    },
+    {
+      "category": "道德合規",
+      "severity": "medium",
+      "title": "爬取目的不明確",
+      "description": "User-Agent 中沒有說明爬取目的",
+      "recommendation": "在 User-Agent 中說明爬取目的，如研究、監控、分析等",
+      "url": null
+    },
+    {
+      "category": "道德合規",
+      "severity": "medium",
+      "title": "透明度不足",
+      "description": "缺少聯繫資訊或明確的爬蟲身份識別",
+      "recommendation": "在 User-Agent 中添加聯繫方式和明確的爬蟲識別",
+      "url": null
+    },
+    {
+      "category": "道德合規",
+      "severity": "low",
+      "title": "資料使用確認",
+      "description": "請確認爬取的資料使用方式符合法律和道德要求",
+      "recommendation": "確保資料使用僅限於聲明的目的，不用於商業獲利或侵權行為",
+      "url": null
+    }
+  ],
+  "recommendations": [
+    "加強法律合規：檢查目標網站使用條款和版權政策",
+    "提升道德實踐：明確爬取目的、增加透明度、尊重服務器資源"
+  ]
+}
